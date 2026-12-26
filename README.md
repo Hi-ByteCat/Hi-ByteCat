@@ -1,6 +1,6 @@
 <!-- 顶部渐变波浪 Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=190&section=header&text=Jingjie&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20%C2%B7%20AI%20Agent%20Engineering&descSize=20&descAlignY=63&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=190&section=header&text=ByteCat&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20%C2%B7%20AI%20Agent%20Engineering&descSize=20&descAlignY=63&animation=fadeIn" width="100%" />
 </p>
 
 <!-- 居中动态打字机副标题 -->
@@ -43,21 +43,21 @@
 <table>
   <tr>
     <td width="52%" valign="top">
-      <strong><a href="https://github.com/hi-jingjie/Ecommerce-analytics">Ecommerce-analytics</a></strong><br/>
+      <strong><a href="https://github.com/Hi-ByteCat/Ecommerce-analytics">Ecommerce-analytics</a></strong><br/>
       <sub>Python · FastAPI · SQLAlchemy · PostgreSQL · Docker</sub><br/><br/>
       面向电商运营的指标查询与退款对账工作台：不可变 CSV 快照导入、数据源/地区权限隔离、两阶段预览-加锁复核、幂等对账与事务级审计日志（SQLite / PostgreSQL 双库验收）。
     </td>
     <td width="48%" valign="top">
-      <strong><a href="https://github.com/hi-jingjie/planproof">PlanProof</a></strong><br/>
+      <strong><a href="https://github.com/Hi-ByteCat/planproof">PlanProof</a></strong><br/>
       <sub>WeChat Mini Program · CloudBase · LLM</sub><br/><br/>
       证据驱动的 AI 任务规划小程序：云函数隔离模型密钥，强制 LLM 提取结果绑定原文引用（<code>evidenceQuote</code>）并经人工确认入库，配套自动测试与评测脚本。
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <strong><a href="https://github.com/hi-jingjie/shadow-relay">Shadow Relay · 影子接力</a></strong> &nbsp;<sub>(C++17 · raylib · CMake · 含单元测试与 Release 试玩包)</sub><br/><br/>
-      <a href="https://github.com/hi-jingjie/shadow-relay">
-        <img src="https://raw.githubusercontent.com/hi-jingjie/shadow-relay/main/media/shadow-relay-level-2.gif" width="460" alt="Shadow Relay Demo" />
+      <strong><a href="https://github.com/Hi-ByteCat/shadow-relay">Shadow Relay · 影子接力</a></strong> &nbsp;<sub>(C++17 · raylib · CMake · 含单元测试与 Release 试玩包)</sub><br/><br/>
+      <a href="https://github.com/Hi-ByteCat/shadow-relay">
+        <img src="https://raw.githubusercontent.com/Hi-ByteCat/shadow-relay/main/media/shadow-relay-level-2.gif" width="460" alt="Shadow Relay Demo" />
       </a><br/>
       <sub>先录制行动轨迹，再让“影子”协同踩踏板开门的五关回合制解谜游戏</sub>
     </td>
