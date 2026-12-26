@@ -1,21 +1,20 @@
 <!-- 顶部渐变波浪 Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=190&section=header&text=ByteCat&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20%C2%B7%20AI%20Agent%20Engineering&descSize=20&descAlignY=63&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=190&section=header&text=ByteCat&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20Agent%20%C2%B7%20Backend%20Engineering&descSize=20&descAlignY=63&animation=fadeIn" width="100%" />
 </p>
 
 <!-- 居中动态打字机副标题 -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=2563EB&center=true&vCenter=true&width=580&lines=CS+Grad+%28%2728%29+%7C+Java+Backend+%26+AI+Agents;Building+Auditable%2C+Verifiable+%26+Guarded+Systems;Next+Up%3A+Agent+Security+Gateway+%26+Langfuse+Evals" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=2563EB&center=true&vCenter=true&width=580&lines=CS+Grad+%28%2728%29+%7C+AI+Agent+%26+Backend+Engineering;Building+Auditable%2C+Verifiable+%26+Guarded+Systems;Next+Up%3A+Agent+Security+Gateway+%26+Langfuse+Evals" alt="Typing SVG" />
 </p>
 
 ---
 
 ### About Me
 
-- 🎓 **28届研究生**，主攻 **Java 后端 & AI Agent 工程化**
+- 🎓 **28届研究生**，主攻 **AI Agent & 后端工程**
 - 🔍 关注 **可验证、可审计、可安全落地** 的后端服务与大模型工作流
 - 🌱 正在推进：跨语言 Agent 安全治理网关（Spring Boot + Redis/Lua）与 Langfuse 自动化评测闭环
-- 💬 欢迎技术交流<!-- 可选：在这里补上公开求职邮箱 -->
 
 ---
 
@@ -57,7 +56,7 @@
     <td colspan="2" align="center">
       <strong><a href="https://github.com/Hi-ByteCat/shadow-relay">Shadow Relay · 影子接力</a></strong> &nbsp;<sub>(C++17 · raylib · CMake · 含单元测试与 Release 试玩包)</sub><br/><br/>
       <a href="https://github.com/Hi-ByteCat/shadow-relay">
-        <img src="https://raw.githubusercontent.com/Hi-ByteCat/shadow-relay/main/media/shadow-relay-level-2.gif" width="460" alt="Shadow Relay Demo" />
+        <img src="./assets/shadow-relay-level-2.gif" width="460" alt="Shadow Relay Demo" />
       </a><br/>
       <sub>先录制行动轨迹，再让“影子”协同踩踏板开门的五关回合制解谜游戏</sub>
     </td>
